@@ -1,0 +1,46 @@
+bước 1 tải các thư viện antd axios redux react-redux tailwind react-route-dom5.3
+bước 2 tạo pages trong pages có 4 folder home login register detail
+bước 3 tạo userRoute để map ra các đường dẫn đến component map ra
+bước 4 tạo folder FormLogin trong folder login để làm trang login sửa lại trường taiKhoan matKhau khi lấy api
+bước 5 tạo services để lấy api ql người dùng từ swagger và localStor để lưu thông tin đăng nhập tokencybersoft vs base url để trong folder configURL
+bước 6 khi lấy api thành công tạo history settimeout chuyển hướng về homepage + thông báo cho ngdung đăng nhập thành công bằng message của antd
+bước 7 tạo folder HOC và component 
+bước 8 trong component tạo headerTheme , userNav bởi vì nó dùng chung ở nhiều nơi nên bỏ vào component , build headerTheme 
+bước 9 trong folder HOC tạo layoutTheme nhận props từ userRoute là Component , render ra headerTheme và Component
+bước 10 trong userRoute sửa lại component : <layoutTheme Component={}}/> nhớ Component viết hoa và thêm key isUseLayout 
+bước 11 quay lại app chỉnh sửa if else chấm tới key isUseLayout để render ra các component sử dụng headerTheme else ngược lại
+bước 12 tạo Navlink cho logo ở headerTheme nhớ có to="/" 
+bước 13 xứ lý userNav bằng redux , tạo redux
+bước 14 set up redux
+bước 15 lưu thông tin của người dùng vào userInfor=null ở redux ( res.data.content )
+bước 16 lấy userInfor làm điều kiện từ redux qua userNav render ra đăng nhập đăng kí đăng xuất
+bước 17 xử lý khi load lại trang không bị đăng xuất = localstorage getItem sau đó bỏ vào userInfor ở reducer
+bước 18 làm nút đăng xuất bằng cách gán lại biến null thông qua redux 
+hoặc xóa localstorage sau đó window. để load lại trang 
+bước 19 làm footer 
+bước 20 lấy danh sách phim api lưu vào services tại movieService
+bước 21 qua homePage useEffect cái movieService vừa tạo , lưu vào state movieList
+bước 22 download lodash nhớ import _ from "lodash"
+bước 23 _.chunk(result.data.content,4) sau đó set lại movieList
+bước 24 tạo MovieItem trong homePage thêm card từ antd vào
+bước 25 tạo MovieCarousel trong homePage thêm carousel từ antd vào
+bước 26 bỏ movieCarousel vào homePage
+bước 27 truyền movieList vào movieCarousel
+bước 28 map 2 lần cái movieList được truyền để render dsPhim lần 2 bỏ MovieItem ( card )
+bước 29 thêm id ở homePage để không bị đụng class với antd
+bước 30 chỉnh sửa nút chuyển hình 
+bước 31 làm lotie animate ờ trang FormLogin
+bước 32 vào trang lotie chọn hình sau đó bỏ file json vào asset đổi tên
+bước 33 npm i lotie-react import Lottie import file json hoặc --force bắt buộc tải
+bước 34 npm i moment import moment from moment tại MovieItem.js chỉnh sửa lại ngày khởi chiếu
+bước 35 build movieItem
+bước 36 download data laythongtinlichchiuhethongrap từ swagger bỏ vào folder movietab trong homepage nhớ convert lại 
+bước 37 tạo thêm folder movieTab copy antd tab bỏ vào movieTab
+bước 38 bỏ movieTab vào homePage 
+bước 39 vào movieService tạo thêm 1 key lấy api laythongtinlichchiuhethongrap
+bước 40 tạo 1 state arr rỗng ( dataRaw ) trong movieTab
+bước 41 lưu lại res.data.content vào state dataRow
+bước 42 map , build movieTab 
+bước 43 lấy api cho detailPage trong movieService có tham số maPhim
+bước 44 sử dụng useEffect lấy api detail về sử dụng useParam bỏ vào maPhim 
+bước 45 build trang detail

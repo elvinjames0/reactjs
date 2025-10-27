@@ -1,0 +1,11 @@
+.imgRight {
+  position: absolute;
+  top: 120px;
+  left: 2px;
+  margin-left: 309px;
+  width: 155px;
+}
+.imgLeft {
+  width: 50%;
+  position: relative;
+}
